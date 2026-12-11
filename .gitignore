@@ -1,0 +1,5 @@
+/target
+/.freeloader/
+.env
+.env.*
+*.log
